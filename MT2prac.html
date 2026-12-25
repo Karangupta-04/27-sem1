@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscription Plans </title>
+  <style>     
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #cac5c5;
+margin: 0;
+padding: 40px 20px;
+}
+.heading {
+text-align: center;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size: 32px;
+margin: 0 0 25px;
+}
+.cards {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 20px;
+}
+.container {
+border: 2px solid #000000;
+padding: 30px;
+max-width: 864px;
+margin: auto;
+background-color: #fff;
+}
+    h2 {
+margin: 0 0 15px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.card {
+border: 2px solid #000000;
+padding: 25px;
+width: 254px;
+text-align: center;
+background-color: #ddf2ff;
+transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+.pro {
+padding: 45px 25px;
+}
+   
+.card:hover {
+transform: translateY(-10px);
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+background-color: #bbdefb;
+}
+.price {
+font-size: 24px;
+font-weight: bold;
+margin-bottom: 15px;
+}
+p {
+margin: 8px 0;
+}
+
+@media (max-width: 700px) {
+body {
+padding: 20px 12px;
+}
+.container {
+padding: 20px;
+}
+.cards {
+flex-direction: column;
+}
+.card {
+width: 100%;
+max-width: 320px;
+}
+.pro {
+padding: 35px 25px;
+}
+}
+
+@media (max-width: 400px) {
+body {
+  padding: 12px 8px;
+}
+.container {
+padding: 12px;
+}
+.heading {
+font-size: 24px;
+margin-bottom: 16px;
+}
+.card,
+.pro {
+padding: 20px 12px;
+}
+.price {
+font-size: 20
+}
+}
+  </style>
+</head>
+
+<body>
+  <div class="container">
+  <h1 class="heading">Our Subscription Plans</h1>
+
+  <div class="cards">
+    <div class="card">
+    <h2><u>BASIC</u></h2>
+    <div class="price">Rs 0</div>
+    <p>1 Project</p>
+    </div>
+
+  <div class="card pro">
+    <h2><u>PRO</u></h2>
+    <div class="price">Rs 499</div>
+    <p>10 Projects</p>
+    <p>Email Support</p>
+  </div>
+
+  <div class="card">
+    <h2><u>TEAM</u></h2>
+    <div class="price">Rs 999</div>
+    <p>Unlimited</p>
+    </div>
+    </div>
+  </div>
+</body>
